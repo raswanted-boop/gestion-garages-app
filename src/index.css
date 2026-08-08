@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* PWA/mobile ergonomics */
+html, body, #root { min-height: 100%; }
+body { margin: 0; -webkit-tap-highlight-color: transparent; }
+button, input, select, textarea { font-size: 16px; }
+@media (max-width: 768px) {
+  .overflow-x-auto { -webkit-overflow-scrolling: touch; }
+  table { min-width: 720px; }
+}
